@@ -5,7 +5,7 @@ Aplikasi Android ringan untuk membantu pengelolaan dan pencatatan kebutuhan dana
 ## 📥 Unduh Aplikasi
 Dapatkan versi terbaru aplikasi langsung melalui halaman rilis resmi:
 
-👉 **[Unduh DanaPokok v1.3 (APK)](/isnandar-droid/DanaPokok/releases/latest)**
+👉 **[Unduh DanaPokok v1.3 (APK)](/app-realese/DanaPokok/releases/latest)**
 
 ## 🚀 Cara Pemasangan
 1. Ketuk tautan unduhan di atas dan pilih file **`DanaPokok_Release_v1.3.apk`** di bagian *Assets*.
